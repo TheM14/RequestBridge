@@ -1,2 +1,9 @@
 # Local workspace notes and assistant context
 .workspace/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
